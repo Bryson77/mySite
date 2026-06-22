@@ -1,0 +1,72 @@
+:root {
+  /* === Brand Colors — Porsche 911 poster palette === */
+  --color-red:        #D5001C;   /* Porsche Guards Red */
+  --color-red-dark:   #A8001A;   /* hover/pressed state */
+  --color-blue:       #0057A8;   /* deep blue accent */
+  --color-blue-light: #1A73C8;   /* blue hover state */
+
+  /* === Surface Colors (light / white-dominant) === */
+  --color-bg:         #FFFFFF;   /* pure white canvas */
+  --color-surface:    #F5F5F5;   /* off-white card background */
+  --color-surface-2:  #EBEBEB;   /* elevated / hover surface */
+  --color-border:     #D8D8D8;   /* subtle rule / border */
+
+  /* === Text Colors === */
+  --color-text:       #151718;   /* near-black — Porsche primary text */
+  --color-text-muted: #6B6B6B;   /* secondary / meta text */
+  --color-text-inv:   #FFFFFF;   /* text on dark/red backgrounds */
+
+  /* === Spacing Scale (8px base) === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* === Typography === */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+  --font-size-hero: clamp(2.5rem, 6vw, 5rem);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.2;
+  --line-height-base: 1.6;
+
+  /* === Animation Timing === */
+  --anim-hero: 1200ms;
+  --anim-section: 600ms;
+  --anim-card: 500ms;
+  --anim-detail: 400ms;
+  --anim-nav: 300ms;
+  --anim-hover: 200ms;
+  --anim-tooltip: 300ms;
+  --anim-tooltip-hide: 200ms;
+  --anim-scroll: 600ms;
+
+  /* === Layout === */
+  --nav-height: 60px;
+  --content-max-width: 1280px;
+  --content-padding-x: clamp(24px, 5vw, 64px);
+  --card-border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

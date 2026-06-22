@@ -1,0 +1,32 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labeled diagram of an engine block showing cylinder bores, crankshaft journal, cooling passages, and deck surface">
+  <rect width="800" height="400" fill="#F5F5F5"/>
+  <!-- Block body -->
+  <rect x="150" y="80" width="500" height="220" rx="8" fill="#EBEBEB" stroke="#151718" stroke-width="2.5"/>
+  <!-- Deck surface -->
+  <line x1="150" y1="100" x2="650" y2="100" stroke="#D5001C" stroke-width="2"/>
+  <!-- Cylinder bores -->
+  <ellipse cx="240" cy="170" rx="55" ry="65" fill="#FFFFFF" stroke="#151718" stroke-width="2"/>
+  <ellipse cx="400" cy="170" rx="55" ry="65" fill="#FFFFFF" stroke="#151718" stroke-width="2"/>
+  <ellipse cx="560" cy="170" rx="55" ry="65" fill="#FFFFFF" stroke="#151718" stroke-width="2"/>
+  <!-- Cooling passages -->
+  <rect x="185" y="108" width="30" height="10" rx="3" fill="none" stroke="#0057A8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <rect x="310" y="108" width="75" height="10" rx="3" fill="none" stroke="#0057A8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <rect x="470" y="108" width="30" height="10" rx="3" fill="none" stroke="#0057A8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <rect x="590" y="108" width="40" height="10" rx="3" fill="none" stroke="#0057A8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <!-- Crankshaft journal -->
+  <rect x="160" y="265" width="480" height="25" rx="4" fill="#D8D8D8" stroke="#151718" stroke-width="1.5"/>
+  <ellipse cx="260" cy="277" rx="22" ry="11" fill="#FFFFFF" stroke="#151718" stroke-width="1.5"/>
+  <ellipse cx="400" cy="277" rx="22" ry="11" fill="#FFFFFF" stroke="#151718" stroke-width="1.5"/>
+  <ellipse cx="540" cy="277" rx="22" ry="11" fill="#FFFFFF" stroke="#151718" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="240" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">Cylinder Bore</text>
+  <text x="400" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">Cylinder Bore</text>
+  <text x="560" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">Cylinder Bore</text>
+  <text x="110" y="104" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#D5001C">Deck Surface</text>
+  <line x1="112" y1="101" x2="150" y2="101" stroke="#D5001C" stroke-width="1"/>
+  <text x="60" y="278" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">Crankshaft</text>
+  <text x="60" y="293" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">Journal</text>
+  <line x1="100" y1="278" x2="155" y2="278" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="740" y="114" font-family="system-ui,sans-serif" font-size="13" fill="#0057A8">Coolant</text>
+  <text x="740" y="129" font-family="system-ui,sans-serif" font-size="13" fill="#0057A8">Passages</text>
+</svg>

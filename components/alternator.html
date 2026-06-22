@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alternator — AutoAnatomy</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/shared.css">
+  <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body>
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">Auto<span class="brand-accent">Anatomy</span></a>
+      <button class="nav-hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="../index.html#engine-bay">Engine Bay</a></li>
+        <li><a href="../index.html#wheels-axles">Wheels &amp; Axles</a></li>
+        <li><a href="../index.html#drivetrain">Drivetrain</a></li>
+      </ul>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </nav>
+
+  <main role="main" class="detail-main">
+    <div class="detail-inner">
+      <a class="back-btn" href="../index.html#engine-bay">← Back to Engine Bay</a>
+      <h1 class="detail-title" tabindex="-1">Alternator</h1>
+      <div class="detail-diagram">
+        <img src="../assets/svgs/alternator.svg" alt="Labeled diagram of an alternator showing rotor, stator windings, rectifier diodes, voltage regulator, and drive pulley" width="800" height="400" loading="lazy">
+      </div>
+      <section class="detail-body">
+        <h2>What is it?</h2>
+        <p>The alternator is an electrical generator driven by the engine via the serpentine belt. Inside the alternator, a rotor — an electromagnet — spins inside a stator, which is a fixed set of copper windings. As the magnetic field rotates, it induces an alternating current (AC) in the stator windings. A built-in rectifier converts this AC into direct current (DC), which is the type of electricity used by a car's battery and electrical systems. A voltage regulator ensures the output stays at a constant 13.5 to 14.5 volts regardless of engine speed, protecting sensitive electronics from over-voltage damage.</p>
+        <h2>Function in the Car</h2>
+        <p>The alternator keeps the battery charged while the engine runs and supplies power to all electrical loads — lights, infotainment, climate control, fuel injectors, and ignition. If the alternator fails, the car runs on battery power alone, which is quickly depleted, causing the engine to stall within minutes.</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/scroll.js"></script>
+  <script src="../js/detail.js"></script>
+</body>
+</html>

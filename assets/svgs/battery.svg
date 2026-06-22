@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Labeled diagram of a car battery showing positive terminal, negative terminal, cell plates, electrolyte, and casing">
+  <rect width="800" height="400" fill="#F5F5F5"/>
+  <!-- Battery casing -->
+  <rect x="180" y="120" width="380" height="200" rx="8" fill="#EBEBEB" stroke="#151718" stroke-width="3"/>
+  <!-- Top surface -->
+  <rect x="180" y="120" width="380" height="28" rx="8" fill="#D8D8D8" stroke="#151718" stroke-width="2"/>
+  <!-- Positive terminal -->
+  <rect x="240" y="100" width="36" height="24" rx="5" fill="#D5001C"/>
+  <rect x="248" y="90" width="20" height="12" rx="3" fill="#D5001C"/>
+  <!-- Negative terminal -->
+  <rect x="464" y="100" width="36" height="24" rx="5" fill="#151718"/>
+  <rect x="472" y="90" width="20" height="12" rx="3" fill="#151718"/>
+  <!-- Cell dividers -->
+  <line x1="243" y1="148" x2="243" y2="318" stroke="#D8D8D8" stroke-width="1.5"/>
+  <line x1="306" y1="148" x2="306" y2="318" stroke="#D8D8D8" stroke-width="1.5"/>
+  <line x1="369" y1="148" x2="369" y2="318" stroke="#D8D8D8" stroke-width="1.5"/>
+  <line x1="432" y1="148" x2="432" y2="318" stroke="#D8D8D8" stroke-width="1.5"/>
+  <line x1="495" y1="148" x2="495" y2="318" stroke="#D8D8D8" stroke-width="1.5"/>
+  <!-- Cell plates (alternating) -->
+  <line x1="214" y1="180" x2="242" y2="180" stroke="#D5001C" stroke-width="2"/>
+  <line x1="214" y1="200" x2="242" y2="200" stroke="#0057A8" stroke-width="2"/>
+  <line x1="214" y1="220" x2="242" y2="220" stroke="#D5001C" stroke-width="2"/>
+  <line x1="214" y1="240" x2="242" y2="240" stroke="#0057A8" stroke-width="2"/>
+  <line x1="214" y1="260" x2="242" y2="260" stroke="#D5001C" stroke-width="2"/>
+  <line x1="214" y1="280" x2="242" y2="280" stroke="#0057A8" stroke-width="2"/>
+  <!-- Electrolyte fill indicator -->
+  <rect x="181" y="280" width="378" height="38" rx="0" fill="#0057A8" opacity="0.12"/>
+  <!-- Labels -->
+  <text x="258" y="76" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#D5001C">+ Positive</text>
+  <text x="482" y="76" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#151718">− Negative</text>
+  <text x="100" y="235" text-anchor="end" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Cell Plates</text>
+  <line x1="105" y1="230" x2="182" y2="230" stroke="#D8D8D8" stroke-width="1.5"/>
+  <text x="100" y="296" text-anchor="end" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Electrolyte</text>
+  <line x1="105" y1="292" x2="181" y2="292" stroke="#0057A8" stroke-width="1.5"/>
+  <text x="620" y="200" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Casing</text>
+  <line x1="616" y1="196" x2="562" y2="190" stroke="#151718" stroke-width="1.5"/>
+  <text x="400" y="375" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#151718">Car Battery — Cutaway View</text>
+</svg>

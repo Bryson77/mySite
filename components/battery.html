@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Battery — AutoAnatomy</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/shared.css">
+  <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body>
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">Auto<span class="brand-accent">Anatomy</span></a>
+      <button class="nav-hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="../index.html#engine-bay">Engine Bay</a></li>
+        <li><a href="../index.html#wheels-axles">Wheels &amp; Axles</a></li>
+        <li><a href="../index.html#drivetrain">Drivetrain</a></li>
+      </ul>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </nav>
+
+  <main role="main" class="detail-main">
+    <div class="detail-inner">
+      <a class="back-btn" href="../index.html#engine-bay">← Back to Engine Bay</a>
+      <h1 class="detail-title" tabindex="-1">Battery</h1>
+      <div class="detail-diagram">
+        <img src="../assets/svgs/battery.svg" alt="Labeled diagram of a car battery showing positive and negative terminals, cell plates, electrolyte solution, and casing" width="800" height="400" loading="lazy">
+      </div>
+      <section class="detail-body">
+        <h2>What is it?</h2>
+        <p>A car battery is a lead-acid electrochemical device that stores electrical energy in a chemical form and releases it as direct current on demand. Inside the casing are six cells, each containing alternating plates of lead and lead dioxide submerged in a sulfuric acid electrolyte solution. Each cell produces approximately 2.1 volts, giving the battery a nominal 12.6 volt output. The battery provides the burst of high current needed to turn the starter motor, which cranks the engine. It also acts as a buffer for the electrical system, absorbing voltage spikes and supplying extra power when demand briefly exceeds the alternator's output.</p>
+        <h2>Function in the Car</h2>
+        <p>The battery's primary role is starting the engine. It also powers all electronics when the engine is off — central locking, alarm systems, and interior lights. Once the engine runs, the alternator takes over supplying power and recharges the battery simultaneously.</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/scroll.js"></script>
+  <script src="../js/detail.js"></script>
+</body>
+</html>

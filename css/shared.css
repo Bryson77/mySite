@@ -1,0 +1,262 @@
+/* =============================================================================
+   shared.css — Nav bar, utilities, and base reset
+   Shared across index.html and all detail pages
+   ============================================================================= */
+
+/* ---------------------------------------------------------------------------
+   1. CSS Reset / Base
+   --------------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scroll behavior controlled by JS only (respects prefers-reduced-motion) */
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  /* Account for fixed nav bar */
+  padding-top: var(--nav-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------------------------------------------------------------------------
+   2. Navigation Bar (.site-nav)
+   --------------------------------------------------------------------------- */
+
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  /* position: fixed acts as the positioning context for .progress-bar (absolute) */
+}
+
+/* ---------------------------------------------------------------------------
+   3. Nav Inner (.nav-inner)
+   --------------------------------------------------------------------------- */
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--content-padding-x);
+}
+
+/* ---------------------------------------------------------------------------
+   4. Nav Brand (.nav-brand)
+   --------------------------------------------------------------------------- */
+
+.nav-brand {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.nav-brand .brand-accent {
+  color: var(--color-red);
+}
+
+/* ---------------------------------------------------------------------------
+   5. Nav Links (.nav-links)
+   --------------------------------------------------------------------------- */
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: color var(--anim-hover) ease,
+              border-color var(--anim-hover) ease;
+}
+
+.nav-links a:hover {
+  color: var(--color-text);
+  border-color: var(--color-red);
+}
+
+.nav-links a.is-active,
+.nav-links a[aria-current="page"] {
+  color: var(--color-text);
+  border-color: var(--color-red);
+}
+
+/* ---------------------------------------------------------------------------
+   6. Hamburger Button (.nav-hamburger)
+   --------------------------------------------------------------------------- */
+
+/* Hidden on desktop — shown only on mobile */
+.nav-hamburger {
+  display: none;
+}
+
+.nav-hamburger__bar {
+  width: 24px;
+  height: 2px;
+  background: var(--color-text);
+  border-radius: 1px;
+  transition: transform var(--anim-nav) ease,
+              opacity var(--anim-nav) ease;
+}
+/* Hamburger → X animation when nav is open */
+.site-nav.is-open .nav-hamburger__bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.site-nav.is-open .nav-hamburger__bar:nth-child(2) {
+  opacity: 0;
+}
+
+.site-nav.is-open .nav-hamburger__bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ---------------------------------------------------------------------------
+   7. Progress Bar (.progress-bar)
+   --------------------------------------------------------------------------- */
+
+.progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: var(--color-red);
+  transition: none;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------------------
+   8. Scroll Margin for Anchored Sections
+   --------------------------------------------------------------------------- */
+
+[id] {
+  scroll-margin-top: var(--nav-height);
+}
+
+/* ---------------------------------------------------------------------------
+   9. Utility Classes
+   --------------------------------------------------------------------------- */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.content-wrapper {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--content-padding-x);
+}
+
+/* ---------------------------------------------------------------------------
+   10. Mobile Breakpoint (< 768px)
+   --------------------------------------------------------------------------- */
+
+@media (max-width: 767px) {
+  /* Show hamburger button on mobile */
+  .nav-hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: var(--space-2);
+  }
+
+  /* Collapse nav links by default on mobile */
+  .nav-links {
+    /* Override desktop flex layout — needs to sit below the nav bar */
+    position: absolute;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height var(--anim-nav) ease;
+
+    /* Reset padding — applied when open */
+    padding: 0 var(--content-padding-x);
+  }
+
+  /* Expand nav links when hamburger is toggled */
+  .site-nav.is-open .nav-links {
+    max-height: 300px;
+    padding: var(--space-4) var(--content-padding-x);
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: var(--space-2) 0;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   11. Desktop Breakpoint (≥ 768px) — ensure hamburger stays hidden
+   --------------------------------------------------------------------------- */
+
+@media (min-width: 768px) {
+  .nav-hamburger {
+    display: none;
+  }
+}

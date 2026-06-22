@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Labeled diagram of a radiator showing upper tank, cooling fins, coolant tubes, lower tank, and outlet">
+  <rect width="800" height="400" fill="#F5F5F5"/>
+  <!-- Upper tank -->
+  <rect x="200" y="60" width="400" height="50" rx="6" fill="#EBEBEB" stroke="#151718" stroke-width="2.5"/>
+  <text x="400" y="91" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#6B6B6B">Upper Tank</text>
+  <!-- Core tubes (vertical) -->
+  <rect x="210" y="110" width="380" height="180" fill="#F5F5F5" stroke="#D8D8D8" stroke-width="1"/>
+  <!-- Vertical coolant tubes -->
+  <line x1="230" y1="110" x2="230" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="258" y1="110" x2="258" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="286" y1="110" x2="286" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="314" y1="110" x2="314" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="342" y1="110" x2="342" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="370" y1="110" x2="370" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="398" y1="110" x2="398" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="426" y1="110" x2="426" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="454" y1="110" x2="454" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="482" y1="110" x2="482" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="510" y1="110" x2="510" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="538" y1="110" x2="538" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <line x1="566" y1="110" x2="566" y2="290" stroke="#0057A8" stroke-width="2"/>
+  <!-- Horizontal fins -->
+  <line x1="210" y1="130" x2="590" y2="130" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="150" x2="590" y2="150" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="170" x2="590" y2="170" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="190" x2="590" y2="190" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="210" x2="590" y2="210" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="230" x2="590" y2="230" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="250" x2="590" y2="250" stroke="#D8D8D8" stroke-width="1"/>
+  <line x1="210" y1="270" x2="590" y2="270" stroke="#D8D8D8" stroke-width="1"/>
+  <!-- Lower tank -->
+  <rect x="200" y="290" width="400" height="50" rx="6" fill="#EBEBEB" stroke="#151718" stroke-width="2.5"/>
+  <text x="400" y="321" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#6B6B6B">Lower Tank</text>
+  <!-- Inlet hose -->
+  <rect x="600" y="65" width="50" height="25" rx="5" fill="#D5001C" opacity="0.8"/>
+  <line x1="600" y1="77" x2="590" y2="85" stroke="#D5001C" stroke-width="2"/>
+  <text x="655" y="81" font-family="system-ui,sans-serif" font-size="13" fill="#D5001C">Inlet</text>
+  <!-- Outlet hose -->
+  <rect x="600" y="305" width="50" height="25" rx="5" fill="#0057A8" opacity="0.8"/>
+  <line x1="600" y1="317" x2="590" y2="308" stroke="#0057A8" stroke-width="2"/>
+  <text x="655" y="322" font-family="system-ui,sans-serif" font-size="13" fill="#0057A8">Outlet</text>
+  <!-- Labels -->
+  <text x="120" y="204" text-anchor="end" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Cooling Fins</text>
+  <line x1="125" y1="200" x2="210" y2="200" stroke="#D8D8D8" stroke-width="1.5"/>
+  <text x="120" y="160" text-anchor="end" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Coolant Tubes</text>
+  <line x1="125" y1="156" x2="210" y2="156" stroke="#0057A8" stroke-width="1.5"/>
+  <text x="400" y="375" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#151718">Radiator — Front View</text>
+</svg>

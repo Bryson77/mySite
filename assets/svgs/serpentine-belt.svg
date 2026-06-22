@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Serpentine belt routing diagram showing crankshaft pulley, alternator, power steering pump, AC compressor, and tensioner pulleys">
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="#F5F5F5"/>
+
+  <!-- Title -->
+  <text x="400" y="28" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#151718" text-anchor="middle">Serpentine Belt — Routing Diagram</text>
+
+  <!--
+    Pulley centers:
+    Crankshaft:      400, 330  r=48
+    Alternator:      580, 95   r=35
+    Power Steering:  200, 95   r=30
+    AC Compressor:   580, 240  r=38
+    Tensioner:       200, 230  r=28
+  -->
+
+  <!-- Belt path (drawn behind pulleys) -->
+  <!-- Belt is a closed loop weaving around all pulleys -->
+  <!-- Approximate tangent routing as polyline -->
+  <polyline
+    points="
+      352,310
+      188,258
+      172,230
+      172,202
+      200,65
+      230,65
+      580,60
+      615,95
+      618,240
+      580,278
+      448,330
+    "
+    fill="none" stroke="#151718" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="0.15"/>
+
+  <!-- Belt as a proper loop path -->
+  <path d="
+    M 400,282
+    L 228,202
+    A 28,28 0 1,1 172,230
+    L 170,230
+    A 28,28 0 0,0 200,202
+    L 200,65
+    A 30,30 0 0,0 170,95
+    L 170,95
+    A 30,30 0 1,1 230,95
+    L 545,60
+    A 35,35 0 0,0 580,60
+    A 35,35 0 1,1 545,130
+    L 618,202
+    A 38,38 0 0,0 618,240
+    A 38,38 0 1,1 542,240
+    L 448,330
+    A 48,48 0 0,0 448,282
+    Z"
+    fill="none" stroke="#151718" stroke-width="10" stroke-linejoin="round" opacity="0"/>
+
+  <!-- Simple clean belt route approximated with lines and arcs -->
+  <!-- Using a path that traces around all 5 pulleys -->
+  <path d="
+    M 448,330
+    L 618,278
+    A 38,38 0 0,0 618,202
+    L 615,130
+    A 35,35 0 0,0 545,60
+    L 230,65
+    A 30,30 0 0,0 170,95
+    A 30,30 0 0,0 200,125
+    L 200,202
+    A 28,28 0 0,0 172,230
+    A 28,28 0 0,0 200,258
+    L 352,330
+    A 48,48 0 0,0 448,330
+    Z"
+    fill="none" stroke="#151718" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Crankshaft pulley (bottom centre, largest) -->
+  <circle cx="400" cy="330" r="48" fill="#D8D8D8" stroke="#151718" stroke-width="3"/>
+  <circle cx="400" cy="330" r="35" fill="#BEBEBE" stroke="#151718" stroke-width="1.5"/>
+  <circle cx="400" cy="330" r="12" fill="#ABABAB" stroke="#151718" stroke-width="1.5"/>
+
+  <!-- Alternator (top right) -->
+  <circle cx="580" cy="95" r="35" fill="#D8D8D8" stroke="#151718" stroke-width="2.5"/>
+  <circle cx="580" cy="95" r="25" fill="#BEBEBE" stroke="#151718" stroke-width="1.5"/>
+  <circle cx="580" cy="95" r="10" fill="#ABABAB" stroke="#151718" stroke-width="1.5"/>
+
+  <!-- Power Steering (top left) -->
+  <circle cx="200" cy="95" r="30" fill="#D8D8D8" stroke="#151718" stroke-width="2.5"/>
+  <circle cx="200" cy="95" r="20" fill="#BEBEBE" stroke="#151718" stroke-width="1.5"/>
+  <circle cx="200" cy="95" r="8" fill="#ABABAB" stroke="#151718" stroke-width="1.5"/>
+
+  <!-- AC Compressor (middle right) -->
+  <circle cx="580" cy="240" r="38" fill="#D8D8D8" stroke="#D5001C" stroke-width="2.5"/>
+  <circle cx="580" cy="240" r="26" fill="#BEBEBE" stroke="#151718" stroke-width="1.5"/>
+  <circle cx="580" cy="240" r="10" fill="#ABABAB" stroke="#151718" stroke-width="1.5"/>
+
+  <!-- Tensioner (middle left) -->
+  <circle cx="200" cy="230" r="28" fill="#D8D8D8" stroke="#0057A8" stroke-width="2.5"/>
+  <circle cx="200" cy="230" r="18" fill="#BEBEBE" stroke="#151718" stroke-width="1.5"/>
+  <circle cx="200" cy="230" r="7" fill="#ABABAB" stroke="#151718" stroke-width="1.5"/>
+
+  <!-- Labels -->
+  <!-- Crankshaft Pulley -->
+  <line x1="400" y1="378" x2="400" y2="392" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="400" y="392" font-family="system-ui, sans-serif" font-size="13" fill="#6B6B6B" text-anchor="middle">Crankshaft Pulley</text>
+
+  <!-- Alternator -->
+  <line x1="615" y1="80" x2="660" y2="58" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="663" y="54" font-family="system-ui, sans-serif" font-size="13" fill="#6B6B6B">Alternator</text>
+
+  <!-- Power Steering -->
+  <line x1="170" y1="80" x2="130" y2="58" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="10" y="54" font-family="system-ui, sans-serif" font-size="13" fill="#6B6B6B">Power Steering</text>
+
+  <!-- AC Compressor -->
+  <line x1="618" y1="240" x2="660" y2="240" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="663" y="244" font-family="system-ui, sans-serif" font-size="13" fill="#6B6B6B">AC Compressor</text>
+
+  <!-- Tensioner -->
+  <line x1="172" y1="230" x2="130" y2="230" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="10" y="234" font-family="system-ui, sans-serif" font-size="13" fill="#6B6B6B">Tensioner</text>
+
+</svg>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoAnatomy — Discover What Powers Every Car</title>
+  <meta name="description" content="Explore the components found in every car — from engine block to brake caliper. Interactive visual guide.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Auto<span class="brand-accent">Anatomy</span></a>
+      <button class="nav-hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#engine-bay">Engine Bay</a></li>
+        <li><a href="#wheels-axles">Wheels &amp; Axles</a></li>
+        <li><a href="#drivetrain">Drivetrain</a></li>
+      </ul>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </nav>
+
+  <main role="main" id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+    <section class="hero" aria-label="Hero">
+
+      <!-- Decorative car silhouette background — aria-hidden -->
+      <div class="hero__bg" aria-hidden="true">
+        <svg class="hero__car-svg" viewBox="0 0 900 350" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+          <!-- Car body outline -->
+          <path d="M80,270 L120,220 Q160,160 240,140 L380,115 Q470,105 550,125 Q620,138 680,165 L780,220 L820,270 Z"
+                fill="none" stroke="#1E1E1E" stroke-width="2.5" stroke-linejoin="round"/>
+          <!-- Windshield -->
+          <path d="M310,140 L360,118 L500,118 L540,140 Z"
+                fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
+          <!-- Rear window -->
+          <path d="M610,138 L660,120 L730,140 L700,165 Z"
+                fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
+          <!-- Front wheel arch -->
+          <path d="M120,220 Q110,270 80,270" fill="none" stroke="#1E1E1E" stroke-width="2"/>
+          <!-- Front wheel -->
+          <circle cx="175" cy="278" r="44" fill="none" stroke="#1E1E1E" stroke-width="2.5"/>
+          <circle cx="175" cy="278" r="20" fill="none" stroke="#2A2A2A" stroke-width="1.5"/>
+          <!-- Rear wheel -->
+          <circle cx="660" cy="278" r="44" fill="none" stroke="#1E1E1E" stroke-width="2.5"/>
+          <circle cx="660" cy="278" r="20" fill="none" stroke="#2A2A2A" stroke-width="1.5"/>
+          <!-- Red accent stripe along body -->
+          <path d="M130,230 Q350,190 820,230"
+                fill="none" stroke="#E30000" stroke-width="1.5" opacity="0.5"/>
+          <!-- Blue accent: headlight -->
+          <ellipse cx="105" cy="240" rx="12" ry="6" fill="none" stroke="#0066CC" stroke-width="1.5" opacity="0.7"/>
+          <!-- Blue accent: taillight -->
+          <rect x="790" y="235" width="20" height="8" rx="2" fill="none" stroke="#0066CC" stroke-width="1.5" opacity="0.7"/>
+        </svg>
+      </div>
+
+      <div class="hero__content content-wrapper">
+        <p class="hero__eyebrow js-hero-animate">Under the Hood</p>
+        <h1 class="hero__title js-hero-animate">Auto<span class="hero__title-accent">Anatomy</span></h1>
+        <p class="hero__tagline js-hero-animate">Discover every component that powers, steers, and stops your car — explained simply.</p>
+        <a class="hero__cta js-hero-animate" href="#engine-bay" id="hero-cta">
+          Explore Components
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 3v14M4 11l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         ENGINE BAY SECTION
+         ============================================================ -->
+    <section id="engine-bay" class="component-section">
+      <div class="content-wrapper">
+        <header class="section-header js-scroll-hidden">
+          <p class="section-eyebrow">Section 01</p>
+          <h2 class="section-title">Engine Bay</h2>
+          <p class="section-intro">The engine bay houses every system that converts fuel into motion — the heart of every car.</p>
+        </header>
+
+        <div class="card-grid">
+
+          <!-- Engine Block -->
+          <a class="card js-scroll-hidden" href="components/engine-block.html" data-section="engine-bay" data-component="engine-block">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Engine block illustration">
+                <svg role="img" aria-label="Engine block illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="8" width="24" height="16" rx="2" stroke="#D5001C" stroke-width="2"/>
+                  <rect x="8" y="12" width="5" height="8" rx="1" stroke="#151718" stroke-width="1.5"/>
+                  <rect x="14" y="12" width="5" height="8" rx="1" stroke="#151718" stroke-width="1.5"/>
+                  <rect x="20" y="12" width="5" height="8" rx="1" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="4" y1="20" x2="28" y2="20" stroke="#D8D8D8" stroke-width="1"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Engine Block</div>
+              </div>
+              <h3 class="card__name">Engine Block</h3>
+              <p class="card__summary">The structural core housing cylinders where fuel combustion generates power.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Radiator -->
+          <a class="card js-scroll-hidden" href="components/radiator.html" data-section="engine-bay" data-component="radiator">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Radiator illustration">
+                <svg role="img" aria-label="Radiator illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="6" width="24" height="20" rx="2" stroke="#D5001C" stroke-width="2"/>
+                  <line x1="9" y1="6" x2="9" y2="26" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="14" y1="6" x2="14" y2="26" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="19" y1="6" x2="19" y2="26" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="24" y1="6" x2="24" y2="26" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="4" y1="11" x2="28" y2="11" stroke="#0057A8" stroke-width="1"/>
+                  <line x1="4" y1="21" x2="28" y2="21" stroke="#0057A8" stroke-width="1"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Radiator</div>
+              </div>
+              <h3 class="card__name">Radiator</h3>
+              <p class="card__summary">Dissipates engine heat by circulating coolant through a network of fins.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Alternator -->
+          <a class="card js-scroll-hidden" href="components/alternator.html" data-section="engine-bay" data-component="alternator">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Alternator illustration">
+                <svg role="img" aria-label="Alternator illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="10" stroke="#D5001C" stroke-width="2"/>
+                  <circle cx="16" cy="16" r="5" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="16" y1="4" x2="16" y2="8" stroke="#0057A8" stroke-width="1.5"/>
+                  <line x1="16" y1="24" x2="16" y2="28" stroke="#0057A8" stroke-width="1.5"/>
+                  <line x1="4" y1="16" x2="8" y2="16" stroke="#0057A8" stroke-width="1.5"/>
+                  <line x1="24" y1="16" x2="28" y2="16" stroke="#0057A8" stroke-width="1.5"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Alternator</div>
+              </div>
+              <h3 class="card__name">Alternator</h3>
+              <p class="card__summary">Converts mechanical energy into electricity to charge the battery while driving.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Battery -->
+          <a class="card js-scroll-hidden" href="components/battery.html" data-section="engine-bay" data-component="battery">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Battery illustration">
+                <svg role="img" aria-label="Battery illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="10" width="22" height="14" rx="2" stroke="#D5001C" stroke-width="2"/>
+                  <rect x="26" y="13" width="3" height="8" rx="1" fill="#D5001C"/>
+                  <line x1="8" y1="14" x2="8" y2="20" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="12" y1="14" x2="12" y2="20" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="8" y1="8" x2="8" y2="10" stroke="#0057A8" stroke-width="2"/>
+                  <line x1="14" y1="8" x2="14" y2="10" stroke="#D5001C" stroke-width="2"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Battery</div>
+              </div>
+              <h3 class="card__name">Battery</h3>
+              <p class="card__summary">Stores electrical energy to start the engine and power electronics when stationary.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Air Filter -->
+          <a class="card js-scroll-hidden" href="components/air-filter.html" data-section="engine-bay" data-component="air-filter">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Air filter illustration">
+                <svg role="img" aria-label="Air filter illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="5" y="9" width="22" height="14" rx="3" stroke="#D5001C" stroke-width="2"/>
+                  <line x1="9" y1="9" x2="9" y2="23" stroke="#151718" stroke-width="1"/>
+                  <line x1="13" y1="9" x2="13" y2="23" stroke="#151718" stroke-width="1"/>
+                  <line x1="17" y1="9" x2="17" y2="23" stroke="#151718" stroke-width="1"/>
+                  <line x1="21" y1="9" x2="21" y2="23" stroke="#151718" stroke-width="1"/>
+                  <path d="M5 14 Q16 11 27 14" stroke="#0057A8" stroke-width="1" fill="none"/>
+                  <path d="M5 19 Q16 16 27 19" stroke="#0057A8" stroke-width="1" fill="none"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Air Filter</div>
+              </div>
+              <h3 class="card__name">Air Filter</h3>
+              <p class="card__summary">Removes dust and debris from intake air to protect engine cylinders from wear.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Serpentine Belt -->
+          <a class="card js-scroll-hidden" href="components/serpentine-belt.html" data-section="engine-bay" data-component="serpentine-belt">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Serpentine belt illustration">
+                <svg role="img" aria-label="Serpentine belt illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="8" cy="8" r="5" stroke="#D5001C" stroke-width="2"/>
+                  <circle cx="24" cy="8" r="3" stroke="#151718" stroke-width="1.5"/>
+                  <circle cx="8" cy="24" r="3" stroke="#151718" stroke-width="1.5"/>
+                  <circle cx="24" cy="24" r="4" stroke="#0057A8" stroke-width="1.5"/>
+                  <path d="M8 3 Q16 8 24 5" stroke="#D5001C" stroke-width="1.5" fill="none"/>
+                  <path d="M8 13 Q16 18 24 11" stroke="#D5001C" stroke-width="1.5" fill="none"/>
+                  <path d="M5 24 Q8 30 11 24" stroke="#D5001C" stroke-width="1.5" fill="none"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Serpentine Belt</div>
+              </div>
+              <h3 class="card__name">Serpentine Belt</h3>
+              <p class="card__summary">A single continuous belt that drives the alternator, power steering, and AC compressor.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHEELS & AXLES SECTION
+         ============================================================ -->
+    <section id="wheels-axles" class="component-section">
+      <div class="content-wrapper">
+        <header class="section-header js-scroll-hidden">
+          <p class="section-eyebrow">Section 02</p>
+          <h2 class="section-title">Wheels &amp; Axles</h2>
+          <p class="section-intro">Wheels and axles transfer engine power to the road and give the driver precise control over speed and direction.</p>
+        </header>
+
+        <div class="card-grid">
+
+          <!-- Wheel -->
+          <a class="card js-scroll-hidden" href="components/wheel.html" data-section="wheels-axles" data-component="wheel">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Wheel illustration">
+                <svg role="img" aria-label="Wheel illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="12" stroke="#D5001C" stroke-width="2"/>
+                  <circle cx="16" cy="16" r="4" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="16" y1="4" x2="16" y2="12" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="16" y1="20" x2="16" y2="28" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="4" y1="16" x2="12" y2="16" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="20" y1="16" x2="28" y2="16" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="7.5" y1="7.5" x2="12" y2="12" stroke="#151718" stroke-width="1.5"/>
+                  <line x1="20" y1="20" x2="24.5" y2="24.5" stroke="#151718" stroke-width="1.5"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Wheel</div>
+              </div>
+              <h3 class="card__name">Wheel</h3>
+              <p class="card__summary">The metal rim that mounts the tire and connects to the hub and brake assembly.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Tire -->
+          <a class="card js-scroll-hidden" href="components/tire.html" data-section="wheels-axles" data-component="tire">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Tire illustration">
+                <svg role="img" aria-label="Tire illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="12" stroke="#D5001C" stroke-width="3"/>
+                  <circle cx="16" cy="16" r="7" stroke="#151718" stroke-width="1.5"/>
+                  <path d="M10 6 Q8 16 10 26" stroke="#151718" stroke-width="1" fill="none"/>
+                  <path d="M22 6 Q24 16 22 26" stroke="#151718" stroke-width="1" fill="none"/>
+                  <path d="M4 12 Q16 10 28 12" stroke="#151718" stroke-width="1" fill="none"/>
+                  <path d="M4 20 Q16 22 28 20" stroke="#151718" stroke-width="1" fill="none"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Tire</div>
+              </div>
+              <h3 class="card__name">Tire</h3>
+              <p class="card__summary">The rubber outer layer providing grip, cushioning, and the car's contact with the road.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Axle Shaft -->
+          <a class="card js-scroll-hidden" href="components/axle-shaft.html" data-section="wheels-axles" data-component="axle-shaft">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Axle shaft illustration">
+                <svg role="img" aria-label="Axle shaft illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="14" width="28" height="4" rx="2" stroke="#D5001C" stroke-width="2"/>
+                  <circle cx="5" cy="16" r="4" stroke="#151718" stroke-width="1.5"/>
+                  <circle cx="27" cy="16" r="4" stroke="#0057A8" stroke-width="1.5"/>
+                  <line x1="9" y1="16" x2="23" y2="16" stroke="#151718" stroke-width="1" stroke-dasharray="2 2"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Axle Shaft</div>
+              </div>
+              <h3 class="card__name">Axle Shaft</h3>
+              <p class="card__summary">Transmits torque from the differential to the wheels, enabling them to rotate.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Wheel Bearing -->
+          <a class="card js-scroll-hidden" href="components/wheel-bearing.html" data-section="wheels-axles" data-component="wheel-bearing">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Wheel bearing illustration">
+                <svg role="img" aria-label="Wheel bearing illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="11" stroke="#D5001C" stroke-width="2"/>
+                  <circle cx="16" cy="16" r="6" stroke="#151718" stroke-width="1.5"/>
+                  <circle cx="16" cy="16" r="2" fill="#D5001C"/>
+                  <circle cx="16" cy="7" r="1.5" fill="#151718"/>
+                  <circle cx="16" cy="25" r="1.5" fill="#151718"/>
+                  <circle cx="7" cy="16" r="1.5" fill="#151718"/>
+                  <circle cx="25" cy="16" r="1.5" fill="#151718"/>
+                  <circle cx="10" cy="10" r="1.5" fill="#0057A8"/>
+                  <circle cx="22" cy="10" r="1.5" fill="#0057A8"/>
+                  <circle cx="10" cy="22" r="1.5" fill="#0057A8"/>
+                  <circle cx="22" cy="22" r="1.5" fill="#0057A8"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Wheel Bearing</div>
+              </div>
+              <h3 class="card__name">Wheel Bearing</h3>
+              <p class="card__summary">Allows the wheel to spin freely on the axle with minimal friction and wear.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Brake Rotor -->
+          <a class="card js-scroll-hidden" href="components/brake-rotor.html" data-section="wheels-axles" data-component="brake-rotor">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Brake rotor illustration">
+                <svg role="img" aria-label="Brake rotor illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="12" stroke="#D5001C" stroke-width="2"/>
+                  <circle cx="16" cy="16" r="5" stroke="#151718" stroke-width="1.5"/>
+                  <path d="M16 4 L16 8" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M16 24 L16 28" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M4 16 L8 16" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M24 16 L28 16" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M7.5 7.5 L10.2 10.2" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M21.8 21.8 L24.5 24.5" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M7.5 24.5 L10.2 21.8" stroke="#D8D8D8" stroke-width="1.5"/>
+                  <path d="M21.8 10.2 L24.5 7.5" stroke="#D8D8D8" stroke-width="1.5"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Brake Rotor</div>
+              </div>
+              <h3 class="card__name">Brake Rotor</h3>
+              <p class="card__summary">A steel disc that rotates with the wheel; clamped by brake pads to slow the car.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+          <!-- Brake Caliper -->
+          <a class="card js-scroll-hidden" href="components/brake-caliper.html" data-section="wheels-axles" data-component="brake-caliper">
+            <article>
+              <div class="card__visual" tabindex="0" aria-label="Brake caliper illustration">
+                <svg role="img" aria-label="Brake caliper illustration" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="10" width="24" height="12" rx="3" stroke="#D5001C" stroke-width="2"/>
+                  <rect x="8" y="13" width="6" height="6" rx="1" stroke="#151718" stroke-width="1.5"/>
+                  <rect x="18" y="13" width="6" height="6" rx="1" stroke="#0057A8" stroke-width="1.5"/>
+                  <line x1="14" y1="16" x2="18" y2="16" stroke="#D8D8D8" stroke-width="1.5"/>
+                </svg>
+                <div class="tooltip" role="tooltip">Brake Caliper</div>
+              </div>
+              <h3 class="card__name">Brake Caliper</h3>
+              <p class="card__summary">Houses the brake pads and pistons that squeeze the rotor to bring the car to a stop.</p>
+              <span class="card__arrow">Learn more →</span>
+            </article>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="site-footer">
+      <div class="content-wrapper">
+        <p>AutoAnatomy — Every car, explained. &nbsp;·&nbsp; A static educational guide.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="js/nav.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/tooltip.js"></script>
+</body>
+</html>

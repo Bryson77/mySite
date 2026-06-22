@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wheel — AutoAnatomy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/shared.css">
+  <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body>
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">Auto<span class="brand-accent">Anatomy</span></a>
+      <button class="nav-hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="../index.html#engine-bay">Engine Bay</a></li>
+        <li><a href="../index.html#wheels-axles">Wheels &amp; Axles</a></li>
+        <li><a href="../index.html#drivetrain">Drivetrain</a></li>
+      </ul>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </nav>
+  <main role="main" class="detail-main">
+    <div class="detail-inner">
+      <a class="back-btn" href="../index.html#wheels-axles">← Back to Wheels &amp; Axles</a>
+      <h1 class="detail-title" tabindex="-1">Wheel</h1>
+      <div class="detail-diagram">
+        <img src="../assets/svgs/wheel.svg" alt="Labeled diagram of a wheel showing rim, spokes, hub bore, bolt pattern holes, and bead seat" width="800" height="400" loading="lazy">
+      </div>
+      <section class="detail-body">
+        <h2>What is it?</h2>
+        <p>The wheel, also called the rim, is the metal circular structure that mounts the tire and connects the vehicle's suspension to the road via the hub and brake assembly. Modern wheels are typically cast or forged from aluminium alloy, though steel wheels remain common on budget and commercial vehicles. The wheel's centre bore fits precisely over the hub, and lug bolts through the bolt-pattern holes clamp it securely. The outer rim edges — called bead seats — grip the tire's inner edges, forming an airtight seal when inflated. Wheel diameter, width, and offset directly affect handling, ride comfort, and the fitment of brake components behind the spokes.</p>
+        <h2>Function in the Car</h2>
+        <p>The wheel provides the structural mounting point for the tire and transmits braking and acceleration forces between the tire and the suspension. It must be strong enough to withstand cornering loads and road impacts while remaining as light as possible to minimise unsprung weight, which directly affects ride quality and steering response.</p>
+      </section>
+    </div>
+  </main>
+  <script src="../js/nav.js"></script>
+  <script src="../js/scroll.js"></script>
+  <script src="../js/detail.js"></script>
+</body>
+</html>

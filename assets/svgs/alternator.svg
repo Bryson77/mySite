@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Labeled diagram of an alternator showing drive pulley, rotor, stator windings, rectifier, and voltage regulator">
+  <rect width="800" height="400" fill="#F5F5F5"/>
+  <!-- Housing outer -->
+  <circle cx="380" cy="200" r="140" fill="#EBEBEB" stroke="#151718" stroke-width="3"/>
+  <!-- Stator windings (ring) -->
+  <circle cx="380" cy="200" r="105" fill="none" stroke="#0057A8" stroke-width="14" stroke-dasharray="16 6"/>
+  <!-- Rotor (inner circle) -->
+  <circle cx="380" cy="200" r="60" fill="#F5F5F5" stroke="#D5001C" stroke-width="2.5"/>
+  <circle cx="380" cy="200" r="15" fill="#151718"/>
+  <!-- Shaft -->
+  <rect x="140" y="193" width="80" height="14" rx="7" fill="#151718"/>
+  <!-- Drive pulley -->
+  <ellipse cx="140" cy="200" rx="30" ry="42" fill="#EBEBEB" stroke="#D5001C" stroke-width="2.5"/>
+  <!-- Belt ribs on pulley -->
+  <line x1="118" y1="178" x2="162" y2="178" stroke="#D5001C" stroke-width="1"/>
+  <line x1="115" y1="188" x2="165" y2="188" stroke="#D5001C" stroke-width="1"/>
+  <line x1="114" y1="200" x2="166" y2="200" stroke="#D5001C" stroke-width="1"/>
+  <line x1="115" y1="212" x2="165" y2="212" stroke="#D5001C" stroke-width="1"/>
+  <line x1="118" y1="222" x2="162" y2="222" stroke="#D5001C" stroke-width="1"/>
+  <!-- Rectifier block -->
+  <rect x="490" y="160" width="60" height="40" rx="4" fill="#EBEBEB" stroke="#0057A8" stroke-width="2"/>
+  <text x="520" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#0057A8">REC</text>
+  <line x1="480" y1="180" x2="490" y2="180" stroke="#0057A8" stroke-width="1.5"/>
+  <!-- Voltage regulator -->
+  <rect x="490" y="215" width="60" height="35" rx="4" fill="#EBEBEB" stroke="#151718" stroke-width="2"/>
+  <text x="520" y="237" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#6B6B6B">V.REG</text>
+  <line x1="480" y1="233" x2="490" y2="233" stroke="#151718" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="90" y="170" text-anchor="end" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Drive Pulley</text>
+  <line x1="95" y1="170" x2="118" y2="182" stroke="#D5001C" stroke-width="1.5"/>
+  <text x="380" y="140" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Stator Windings</text>
+  <line x1="380" y1="145" x2="380" y2="155" stroke="#0057A8" stroke-width="1.5"/>
+  <text x="380" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Rotor</text>
+  <text x="580" y="185" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Rectifier</text>
+  <text x="580" y="238" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Voltage</text>
+  <text x="580" y="253" font-family="system-ui,sans-serif" font-size="14" fill="#151718">Regulator</text>
+  <text x="400" y="375" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#151718">Alternator — Cross Section</text>
+</svg>

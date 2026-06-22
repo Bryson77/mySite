@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tire — AutoAnatomy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/shared.css">
+  <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body>
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">Auto<span class="brand-accent">Anatomy</span></a>
+      <button class="nav-hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+        <span class="nav-hamburger__bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="../index.html#engine-bay">Engine Bay</a></li>
+        <li><a href="../index.html#wheels-axles">Wheels &amp; Axles</a></li>
+        <li><a href="../index.html#drivetrain">Drivetrain</a></li>
+      </ul>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </nav>
+  <main role="main" class="detail-main">
+    <div class="detail-inner">
+      <a class="back-btn" href="../index.html#wheels-axles">← Back to Wheels &amp; Axles</a>
+      <h1 class="detail-title" tabindex="-1">Tire</h1>
+      <div class="detail-diagram">
+        <img src="../assets/svgs/tire.svg" alt="Labeled cross-section diagram of a tire showing tread, sidewall, bead wire, belt layers, body ply, and inner liner" width="800" height="400" loading="lazy">
+      </div>
+      <section class="detail-body">
+        <h2>What is it?</h2>
+        <p>The tire is the rubber outer casing that sits on the wheel rim and makes the car's only contact with the road surface. A modern radial tire is a sophisticated composite structure. The inner liner is an airtight rubber layer that holds pressurised air. Steel belt layers beneath the tread provide rigidity and puncture resistance. Radial cord plies running from bead to bead give the sidewalls flexibility to absorb impacts. The steel bead wires lock the tire to the rim. The outer tread is moulded with grooves and sipes that channel water away, maintaining contact with the road in wet conditions and preventing aquaplaning at speed.</p>
+        <h2>Function in the Car</h2>
+        <p>The tire's tread generates grip through friction between the rubber compound and the road, enabling acceleration, cornering, and braking. Tire pressure, tread depth, and compound directly determine stopping distance, fuel efficiency, and handling limits. A worn or under-inflated tire dramatically increases braking distance and the risk of a sudden blowout at motorway speeds.</p>
+      </section>
+    </div>
+  </main>
+  <script src="../js/nav.js"></script>
+  <script src="../js/scroll.js"></script>
+  <script src="../js/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Labeled diagram of an air filter showing pleated filter media, end caps, clean air outlet, dirty air inlet, and housing">
+  <rect width="800" height="400" fill="#F5F5F5"/>
+  <!-- Housing outer -->
+  <rect x="160" y="90" width="480" height="220" rx="12" fill="#EBEBEB" stroke="#151718" stroke-width="2.5"/>
+  <!-- End caps -->
+  <rect x="160" y="90" width="36" height="220" rx="8" fill="#D8D8D8" stroke="#151718" stroke-width="2"/>
+  <rect x="604" y="90" width="36" height="220" rx="8" fill="#D8D8D8" stroke="#151718" stroke-width="2"/>
+  <!-- Pleated filter media (accordion) -->
+  <path d="M196 100 L196 300 M210 300 L210 100 M224 100 L224 300 M238 300 L238 100 M252 100 L252 300 M266 300 L266 100 M280 100 L280 300 M294 300 L294 100 M308 100 L308 300 M322 300 L322 100 M336 100 L336 300 M350 300 L350 100 M364 100 L364 300 M378 300 L378 100 M392 100 L392 300 M406 300 L406 100 M420 100 L420 300 M434 300 L434 100 M448 100 L448 300 M462 300 L462 100 M476 100 L476 300 M490 300 L490 100 M504 100 L504 300 M518 300 L518 100 M532 100 L532 300 M546 300 L546 100 M560 100 L560 300 M574 300 L574 100 M588 100 L588 300" fill="none" stroke="#151718" stroke-width="1.5"/>
+  <!-- Dirty air arrows (left) -->
+  <path d="M60 140 L140 140" stroke="#D5001C" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M60 200 L140 200" stroke="#D5001C" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M60 260 L140 260" stroke="#D5001C" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Clean air arrows (right) -->
+  <path d="M660 140 L740 140" stroke="#0057A8" stroke-width="2" marker-end="url(#arr2)"/>
+  <path d="M660 200 L740 200" stroke="#0057A8" stroke-width="2" marker-end="url(#arr2)"/>
+  <path d="M660 260 L740 260" stroke="#0057A8" stroke-width="2" marker-end="url(#arr2)"/>
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#D5001C"/>
+    </marker>
+    <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#0057A8"/>
+    </marker>
+  </defs>
+  <!-- Labels -->
+  <text x="60" y="105" font-family="system-ui,sans-serif" font-size="14" fill="#D5001C">Dirty Air In</text>
+  <text x="660" y="105" font-family="system-ui,sans-serif" font-size="14" fill="#0057A8">Clean Air Out</text>
+  <text x="178" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">End Cap</text>
+  <text x="622" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#6B6B6B">End Cap</text>
+  <text x="400" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#151718">Pleated Filter Media</text>
+  <line x1="400" y1="302" x2="400" y2="340" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="400" y="375" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#151718">Air Filter — Cross Section</text>
+</svg>

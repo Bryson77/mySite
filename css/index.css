@@ -1,0 +1,597 @@
+/* =============================================================================
+   index.css — Hero, component sections, card grid, scroll animations
+   ============================================================================= */
+
+/* ---------------------------------------------------------------------------
+   Hero Section
+   --------------------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  height: 100vh;
+  height: 100dvh; /* modern browsers */
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+/* Fallback for browsers without dvh support */
+@supports not (height: 100dvh) {
+  .hero {
+    height: 100vh;
+  }
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero__car-svg {
+  width: 70%;
+  max-width: 800px;
+  opacity: 0.18;
+  transform: translateX(5%);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+  max-width: 680px;
+}
+
+.hero__eyebrow {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-red);
+  margin-bottom: var(--space-4);
+}
+
+.hero__title {
+  font-size: var(--font-size-hero);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text);
+  margin-bottom: var(--space-6);
+  letter-spacing: -0.02em;
+}
+
+.hero__title-accent {
+  color: var(--color-red);
+}
+
+.hero__tagline {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-base);
+  margin-bottom: var(--space-12);
+  max-width: 520px;
+}
+
+.hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-red);
+  color: #ffffff;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: var(--space-4) var(--space-8);
+  border-radius: 2px;
+  transition: background var(--anim-hover) ease, transform var(--anim-hover) ease;
+}
+
+.hero__cta:hover {
+  background: var(--color-red-dark);
+  transform: translateY(-2px);
+}
+
+.hero__cta:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+/* ---------------------------------------------------------------------------
+   Hero Entrance Animation (Req 2.2 — 1200ms, transform + opacity only)
+   --------------------------------------------------------------------------- */
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.js-hero-animate {
+  opacity: 0;
+  animation: hero-in var(--anim-hero) cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Staggered delays: eyebrow → title → tagline → CTA */
+.hero__content .js-hero-animate:nth-child(1) { animation-delay:   0ms; }
+.hero__content .js-hero-animate:nth-child(2) { animation-delay: 150ms; }
+.hero__content .js-hero-animate:nth-child(3) { animation-delay: 300ms; }
+.hero__content .js-hero-animate:nth-child(4) { animation-delay: 500ms; }
+
+/* ---------------------------------------------------------------------------
+   Scroll Animation Classes (used by IntersectionObserver in scroll.js)
+   --------------------------------------------------------------------------- */
+
+.js-scroll-hidden {
+  opacity: 0;
+  transform: translateY(32px);
+}
+
+.js-scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity var(--anim-card) ease,
+              transform var(--anim-card) ease;
+}
+
+/* Section headers get a longer animation */
+.section-header.js-scroll-visible {
+  transition: opacity var(--anim-section) ease,
+              transform var(--anim-section) ease;
+}
+
+/* ---------------------------------------------------------------------------
+   Component Sections
+   --------------------------------------------------------------------------- */
+
+.component-section {
+  padding: var(--space-32) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.section-header {
+  margin-bottom: var(--space-16);
+}
+
+.section-eyebrow {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-red);
+  margin-bottom: var(--space-3);
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  line-height: var(--line-height-tight);
+  margin-bottom: var(--space-4);
+}
+
+.section-intro {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+  max-width: 60ch;
+  line-height: var(--line-height-base);
+}
+
+/* ---------------------------------------------------------------------------
+   Card Grid
+   --------------------------------------------------------------------------- */
+
+.card-grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 480px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Component Card
+   --------------------------------------------------------------------------- */
+
+.card {
+  display: block;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-border-radius);
+  text-decoration: none;
+  color: var(--color-text);
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--anim-hover) ease,
+              box-shadow var(--anim-hover) ease,
+              border-color var(--anim-hover) ease;
+}
+
+/* Red accent line at top — scales in on hover */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--color-red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--anim-hover) ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.10);
+  border-color: var(--color-red);
+}
+
+.card:hover::before,
+.card:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+/* Card inner layout */
+.card article {
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+}
+
+/* Card visual area with SVG icon */
+.card__visual {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface-2);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.card__visual svg {
+  width: 32px;
+  height: 32px;
+}
+
+.card__name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  letter-spacing: -0.01em;
+  line-height: var(--line-height-tight);
+}
+
+.card__summary {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-base);
+  flex-grow: 1;
+}
+
+/* "Learn more" indicator */
+.card__arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-red);
+  margin-top: var(--space-2);
+  transition: gap var(--anim-hover) ease;
+}
+
+.card:hover .card__arrow,
+.card:focus-visible .card__arrow {
+  gap: var(--space-2);
+}
+
+/* ---------------------------------------------------------------------------
+   Tooltip
+   --------------------------------------------------------------------------- */
+
+.tooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-text);
+  color: var(--color-text-inv);
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--anim-tooltip) ease,
+              visibility var(--anim-tooltip) ease;
+  z-index: 10;
+}
+
+.tooltip.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.tooltip.is-hiding {
+  transition: opacity var(--anim-tooltip-hide) ease,
+              visibility var(--anim-tooltip-hide) ease;
+}
+
+/* Tooltip arrow */
+.tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--color-text);
+}
+
+/* ---------------------------------------------------------------------------
+   Section divider / footer strip
+   --------------------------------------------------------------------------- */
+
+.site-footer {
+  padding: var(--space-16) 0;
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.site-footer p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  letter-spacing: 0.05em;
+}
+
+/* ---------------------------------------------------------------------------
+   Component Sections
+   --------------------------------------------------------------------------- */
+
+.component-section {
+  padding: var(--space-32) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.component-section:last-child {
+  border-bottom: none;
+}
+
+.section-header {
+  max-width: var(--content-max-width);
+  margin: 0 auto var(--space-16);
+  padding: 0 var(--content-padding-x);
+}
+
+.section-label {
+  display: inline-block;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-red);
+  margin-bottom: var(--space-3);
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+
+.section-intro {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-base);
+  max-width: 60ch;
+}
+
+/* ---------------------------------------------------------------------------
+   Card Grid
+   --------------------------------------------------------------------------- */
+
+.card-grid {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--content-padding-x);
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 480px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Component Card
+   --------------------------------------------------------------------------- */
+
+.card {
+  display: block;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-border-radius);
+  text-decoration: none;
+  color: var(--color-text);
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--anim-hover) ease,
+              box-shadow var(--anim-hover) ease,
+              border-color var(--anim-hover) ease;
+}
+
+/* Red top accent line — slides in on hover */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--color-red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--anim-hover) ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  border-color: var(--color-border);
+}
+
+.card:hover::before,
+.card:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+/* Card inner article */
+.card article {
+  padding: var(--space-6);
+}
+
+/* ---------------------------------------------------------------------------
+   Card Visual (icon + tooltip wrapper)
+   --------------------------------------------------------------------------- */
+
+.card__visual {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface-2);
+  border-radius: 50%;
+  cursor: default;
+}
+
+.card__visual svg {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.card__name {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  letter-spacing: 0.02em;
+  margin-bottom: var(--space-2);
+  text-transform: uppercase;
+  font-size: var(--font-size-sm);
+}
+
+.card__summary {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-base);
+}
+
+/* ---------------------------------------------------------------------------
+   Tooltip
+   --------------------------------------------------------------------------- */
+
+.tooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-text);
+  color: var(--color-bg);
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 200;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--anim-tooltip) ease,
+              visibility var(--anim-tooltip) ease;
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%; left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--color-text);
+}
+
+.tooltip.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.tooltip.is-hiding {
+  transition: opacity var(--anim-tooltip-hide) ease,
+              visibility var(--anim-tooltip-hide) ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ---------------------------------------------------------------------------
+   Responsive tweaks
+   --------------------------------------------------------------------------- */
+
+@media (max-width: 479px) {
+  .component-section {
+    padding: var(--space-16) 0;
+  }
+}
